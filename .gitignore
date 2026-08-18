@@ -1,0 +1,56 @@
+# Env / secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# Dependency directories
+node_modules/
+.venv/
+venv/
+env/
+__pycache__/
+*.egg-info/
+.pnpm-store/
+
+# Cloned third-party assets (reproducible via target-env/README.md)
+target-env/miniwob-plusplus/
+
+# Local credentials / auth state
+.credentials/
+*.session
+storage_state.json
+auth.json
+
+# Temporary browser/session state
+.playwright/
+playwright/.cache/
+playwright-report/
+test-results/
+.cache/
+.selenium/
+
+# Temporary logs / traces
+*.log
+logs/
+*.trace
+traces/
+npm-debug.log*
+
+# Build artifacts
+dist/
+build/
+out/
+*.egg
+*.whl
+.next/
+
+# IDE / OS-generated files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
